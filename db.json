@@ -1,0 +1,14 @@
+{
+  "contacts": [
+    {
+      "id": "1",
+      "name": "Maurício",
+      "phone": "123456"
+    },
+    {
+      "id": "b02a",
+      "name": "Leo",
+      "phone": "169383092"
+    }
+  ]
+}
